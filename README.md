@@ -8,7 +8,7 @@ Tableau de bord interactif qui suit des indicateurs clés de santé publique (pa
 mortalité maternelle et infantile) dans 21 pays d'Afrique subsaharienne francophone, à partir des
 données ouvertes de l'Organisation mondiale de la Santé.
 
-**🔗 Démo en ligne :** _à ajouter après déploiement_
+**🔗 Démo en ligne : https://observatoire-sante-afrique-aajjb3pynopkzkbyzqc4nb.streamlit.app/ ** _à ajouter après déploiement_
 
 ![Capture d'écran](docs/capture.png) <!-- à ajouter -->
 
