@@ -16,7 +16,7 @@ SCHEMA = pa.DataFrameSchema(
         "indicateur": pa.Column(str, pa.Check.isin(list(INDICATORS))),
         "iso3": pa.Column(str, pa.Check.isin(list(COUNTRIES))),
         "pays": pa.Column(str),
-        "annee": pa.Column("int64", pa.Check.in_range(1990, 2100)),
+        "annee": pa.Column("int64", pa.Check.in_range(1950, 2100)),
         "valeur": pa.Column("float64", pa.Check.ge(0)),
         "borne_basse": pa.Column("float64", nullable=True),
         "borne_haute": pa.Column("float64", nullable=True),
