@@ -1,6 +1,6 @@
 # 🩺 Observatoire de santé publique – Afrique subsaharienne francophone
 
-[![CI](https://github.com/VOTRE_PSEUDO/observatoire-sante-afrique/actions/workflows/ci.yml/badge.svg)](https://github.com/VOTRE_PSEUDO/observatoire-sante-afrique/actions/workflows/ci.yml)
+[![CI](https://github.com/Sabour-Fidel/observatoire-sante-afrique/actions/workflows/ci.yml/badge.svg)](https://github.com/Sabour-Fidel/observatoire-sante-afrique/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![Licence](https://img.shields.io/badge/licence-MIT-green)
 
@@ -52,7 +52,7 @@ moins de 5 ans, néonatale) et espérance de vie. Détails dans
 ## Installation
 
 ```bash
-git clone https://github.com/VOTRE_PSEUDO/observatoire-sante-afrique.git
+git clone https://github.com/Sabour-Fidel/observatoire-sante-afrique.git
 cd observatoire-sante-afrique
 python -m venv .venv && source .venv/bin/activate   # Windows : .venv\Scripts\activate
 pip install -e ".[dev]"
