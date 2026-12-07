@@ -1,0 +1,13 @@
+{
+  "mise_a_jour": "2026-12-07T13:43:49+00:00",
+  "lignes": 3465,
+  "indicateurs": [
+    "MALARIA_EST_DEATHS",
+    "MALARIA_EST_INCIDENCE",
+    "MDG_0000000026",
+    "WHOSIS_000001",
+    "WHS4_100",
+    "WHS8_110"
+  ],
+  "echecs": []
+}
