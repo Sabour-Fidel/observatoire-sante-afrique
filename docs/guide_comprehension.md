@@ -4,7 +4,7 @@
 
 ## 1. Le projet en une minute
 
-**Problème résolu.** Les données de santé publique de l'OMS sont disponibles mais dispersées et en anglais. Le projet les télécharge automatiquement, les nettoie, les contrôle, puis les affiche dans un tableau de bord en français pour 21 pays d'Afrique subsaharienne francophone.
+**Problème résolu.** Les données de santé publique de l'OMS sont disponibles mais dispersées. Le projet les télécharge automatiquement, les nettoie, les contrôle, puis les affiche dans un tableau de bord pour 21 pays d'Afrique subsaharienne francophone.
 
 **Le flux en une phrase.** L'API de l'OMS fournit des données brutes (JSON), le code les transforme en tableau propre, un contrôle qualité vérifie ce tableau, il est enregistré dans un fichier Parquet, puis l'application Streamlit lit ce fichier et dessine cartes et courbes.
 
