@@ -1,19 +1,23 @@
-# Guide de compréhension – Observatoire de santé publique
+# Guide de compréhension
 
-*Guide d'apprentissage pas à pas : du besoin métier à la dernière ligne de code · version 1.0 · 9 décembre 2026*
+*Du besoin métier à l'exploitation · version 1.0 · 09.12.2026*
 
-## 1. Le projet en une minute
+## 1. Description du projet Observatoire
 
-**Problème résolu.** Les données de santé publique de l'OMS sont disponibles mais dispersées. Le projet les télécharge automatiquement, les nettoie, les contrôle, puis les affiche dans un tableau de bord pour 21 pays d'Afrique subsaharienne francophone.
+**Problématique** 
 
-**Le flux en une phrase.** L'API de l'OMS fournit des données brutes (JSON), le code les transforme en tableau propre, un contrôle qualité vérifie ce tableau, il est enregistré dans un fichier Parquet, puis l'application Streamlit lit ce fichier et dessine cartes et courbes.
+Les données de santé publique produites par l’Organisation mondiale de la Santé (OMS) sont accessibles à travers des ressources hétérogènes, dont la dispersion et les différences de structuration entravent leur exploitation comparative. Ce projet met en œuvre une chaîne reproductible d’ingestion, de l'harmonisation, de contrôle qualité et de restitution analytique, afin de rendre ces données comparables et interprétables pour 21 pays d’Afrique subsaharienne francophone, au moyen d’un tableau de bord interactif.
 
-**Deux mondes à bien distinguer :**
+**Flux de données** 
 
-- **Le pipeline** (côté données) s'exécute une fois par mois et produit des données. Il ne dessine rien.
-- **L'application** (côté affichage) s'exécute à chaque visite et lit des données déjà prêtes. Elle ne télécharge rien.
+Données brutes JSON issues de l’API de l’OMS → nettoyage en tableau exploitable → vérification qualité → stockage dans un fichier Parquet → lecture puis visualisation sur cartes et courbes via Streamlit.
 
-Cette séparation est le principe d'architecture le plus important du projet : si l'API de l'OMS tombe en panne, le tableau de bord continue de fonctionner avec les dernières données enregistrées.
+**Plan fonctionnel**
+
+- **Le pipeline de données**, exécute selon une périodicité mensuelle, assure l'acquisition, la transformation, la validation et la persistance des données. Il relève du traitement amont et n'intervient pas dans leur représentation visuelle.
+- **L'application de restitution**, sollicitée à chaque consultation, exploite les données préalablement préparées et stockées afin de produire les visualisations et les interactions du tableau de bord. Elle n’effectue aucune acquisition auprès de l’API de l’OMS.
+
+Cette séparation constitue un principe structurant de l’architecture : elle découple la disponibilité du service de visualisation de celle de la source externe. En cas d’indisponibilité de l’API de l’OMS, le tableau de bord demeure ainsi opérationnel et restitue le dernier état des données persisté.
 
 ## 2. Architecture
 
