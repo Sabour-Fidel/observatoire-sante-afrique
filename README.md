@@ -30,6 +30,7 @@ jour automatiquement chaque mois, et documente explicitement les limites des don
 | Tests automatisés (pytest) et lint (ruff) | `tests/`, `.github/workflows/ci.yml` |
 | Automatisation du rafraîchissement des données | `.github/workflows/refresh_data.yml` |
 | Documentation méthodologique | `docs/` |
+| Compréhension du projet | https://github.com/Sabour-Fidel/observatoire-sante-afrique/blob/main/docs/guide_comprehension.md |
 
 ## Architecture
 
