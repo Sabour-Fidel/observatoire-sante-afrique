@@ -1,0 +1,20 @@
+
+[theme]
+
+# Mode général
+base = "light"
+
+# Couleur principale : bleu institutionnel
+primaryColor = "#17365D"
+
+# Fond principal
+backgroundColor = "#FFFFFF"
+
+# Fond secondaire : gris bleuté
+secondaryBackgroundColor = "#EAF0F6"
+
+# Couleur des textes
+textColor = "#263445"
+
+# Police
+font = "sans serif"
