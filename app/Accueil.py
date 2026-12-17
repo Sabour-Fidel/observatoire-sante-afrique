@@ -6,8 +6,6 @@ from obs_sante.dashboard import load_metadata, require_data
 
 st.set_page_config(page_title="lamana | Observatoire des données de santé publique", page_icon="🩺", layout="wide")
 
-st.title("🩺 Observatoire de santé publique")
-
 # Identité visuelle et présentation
 st.markdown(
     """
