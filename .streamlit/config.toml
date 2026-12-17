@@ -8,7 +8,7 @@ base = "light"
 primaryColor = "#b3bac5"
 
 # Fond principal
-backgroundColor = "#f3f7fd"
+backgroundColor = "#FFFFFF"
 
 # Fond secondaire : gris bleuté
 secondaryBackgroundColor = "#EAF0F6"
