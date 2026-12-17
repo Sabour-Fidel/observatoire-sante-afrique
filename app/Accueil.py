@@ -4,9 +4,25 @@ from obs_sante import analysis
 from obs_sante.config import COUNTRIES, INDICATORS, SOURCE_NOTE
 from obs_sante.dashboard import load_metadata, require_data
 
-st.set_page_config(page_title="Observatoire santé Afrique", page_icon="🩺", layout="wide")
+st.set_page_config(page_title="lamana | Observatoire des données de santé publique", page_icon="🩺", layout="wide")
 
 st.title("🩺 Observatoire de santé publique")
+
+# Identité visuelle et présentation
+st.markdown(
+    """
+    <div style="padding: 10px 0 15px 0;">
+        <h1 style="color: #17365D; font-size: 42px; margin-bottom: 0;">
+            lamana
+        </h1>
+        <h3 style="color: #52677F; font-weight: 400; margin-top: 5px;">
+            🩺 Observatoire des données de santé publique
+        </h3>
+    </div>
+    """,
+    unsafe_allow_html=True
+)
+
 st.markdown(
     "Suivi d'indicateurs clés de santé publique dans les "
     f"**{len(COUNTRIES)} pays d'Afrique subsaharienne francophone** : paludisme, "
