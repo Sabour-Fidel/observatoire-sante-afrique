@@ -6,20 +6,53 @@ from obs_sante.dashboard import load_metadata, require_data
 
 st.set_page_config(page_title="lamana | Observatoire des données de santé publique", page_icon="🩺", layout="wide")
 
-# Identité visuelle et présentation
+# Identité visuelle de lamana
 st.markdown(
     """
-    <div style="padding: 10px 0 15px 0;">
-        <h1 style="color: #17365D; font-size: 42px; margin-bottom: 0;">
-            lamana
-        </h1>
-        <h3 style="color: #52677F; font-weight: 400; margin-top: 5px;">
-            🩺 Observatoire des données de santé publique
-        </h3>
+    <div style="
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        padding: 15px 0 20px 0;
+    ">
+        <div style="
+            background-color: #17365D;
+            color: white;
+            width: 75px;
+            height: 75px;
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 38px;
+            flex-shrink: 0;
+        ">
+            👥
+        </div>
+
+        <div>
+            <h1 style="
+                color: #17365D;
+                font-size: 42px;
+                margin: 0;
+                line-height: 1.2;
+            ">
+                lamana
+            </h1>
+
+            <p style="
+                color: #52677F;
+                font-size: 18px;
+                margin: 4px 0;
+            ">
+                Observatoire des données de santé publique
+            </p>
+        </div>
     </div>
     """,
     unsafe_allow_html=True
 )
+
 
 st.markdown(
     "Suivi d'indicateurs clés de santé publique dans les "
