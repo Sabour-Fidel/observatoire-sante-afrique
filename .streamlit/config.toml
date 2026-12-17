@@ -5,10 +5,10 @@
 base = "light"
 
 # Couleur principale : bleu institutionnel
-primaryColor = "#17365D"
+primaryColor = "#b3bac5"
 
 # Fond principal
-backgroundColor = "#FFFFFF"
+backgroundColor = "#f3f7fd"
 
 # Fond secondaire : gris bleuté
 secondaryBackgroundColor = "#EAF0F6"
@@ -17,4 +17,4 @@ secondaryBackgroundColor = "#EAF0F6"
 textColor = "#263445"
 
 # Police
-font = "sans serif"
+font = "Ubuntu"
