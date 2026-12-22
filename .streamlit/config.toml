@@ -11,7 +11,7 @@ primaryColor = "#790a43"
 backgroundColor = "#FFFFFF"
 
 # Fond secondaire : gris bleuté
-secondaryBackgroundColor = "#EAF0F6"
+secondaryBackgroundColor = "#790a43"
 
 # Couleur des textes
 textColor = "#263445"
