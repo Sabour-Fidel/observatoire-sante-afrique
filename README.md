@@ -63,11 +63,6 @@ streamlit run app/Accueil.py      # lance le tableau de bord
 pytest                            # lance les tests
 ```
 
-## Constats clés
-
-_À rédiger après exploration des données : 3 à 5 observations chiffrées, par exemple l'évolution
-de la mortalité des moins de 5 ans depuis 2000, les pays où la couverture vaccinale a reculé, etc._
-
 ## Limites
 
 Une grande partie des chiffres sont des **estimations modélisées** par l'OMS, pas des comptages
