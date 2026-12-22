@@ -5,10 +5,10 @@
 base = "light"
 
 # Couleur principale
-primaryColor = "#F5F5F5"
+primaryColor = "#790a43"
 
 # Fond principal
-backgroundColor = "#FFFFFF"
+backgroundColor = "#F5F5F5"
 
 # Fond secondaire
 secondaryBackgroundColor = "#790a43"
