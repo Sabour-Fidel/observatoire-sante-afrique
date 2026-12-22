@@ -4,13 +4,13 @@
 # Mode général
 base = "light"
 
-# Couleur principale : bleu institutionnel
-primaryColor = "#790a43"
+# Couleur principale
+primaryColor = "#F5F5F5"
 
 # Fond principal
 backgroundColor = "#FFFFFF"
 
-# Fond secondaire : gris bleuté
+# Fond secondaire
 secondaryBackgroundColor = "#790a43"
 
 # Couleur des textes
