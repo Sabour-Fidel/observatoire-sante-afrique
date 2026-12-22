@@ -1,20 +1,19 @@
-
 [theme]
 
 # Mode général
 base = "light"
 
-# Couleur principale
-primaryColor = "#790a43"
+# Couleur principale : boutons et éléments interactifs
+primaryColor = "#1F5A85"
 
-# Fond principal
-backgroundColor = "#F5F5F5"
+# Fond général de l'application
+backgroundColor = "#F3F6FA"
 
-# Fond secondaire
-secondaryBackgroundColor = "#790a43"
+# Fond secondaire : cartes, conteneurs et panneaux
+secondaryBackgroundColor = "#FFFFFF"
 
 # Couleur des textes
 textColor = "#000000"
 
 # Police
-font = "Sans serif"
+font = "sans serif"
