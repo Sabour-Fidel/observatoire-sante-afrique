@@ -13,7 +13,7 @@ st.markdown(
         <h1 style="color: #17365D; font-size: 42px; margin-bottom: 0;">
             lamana
         </h1>
-        <h3 style="color: #52677F; font-weight: 400; margin-top: 5px;">
+        <h3 style="color: #17365D; font-weight: 400; margin-top: 5px;">
             🩺 Observatoire des données de santé publique
         </h3>
     </div>
