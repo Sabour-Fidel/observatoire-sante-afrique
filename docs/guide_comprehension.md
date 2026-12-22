@@ -42,7 +42,7 @@ Deux automatisations tournent en parallèle sur GitHub : `refresh_data.yml` lanc
 
 1. **Une responsabilité par module.** Télécharger, nettoyer, valider et afficher sont quatre métiers séparés, donc quatre endroits séparés.
 2. **Configuration centralisée.** Pays et indicateurs sont déclarés dans `config.py` uniquement. Ajouter un indicateur revient à modifier un seul fichier.
-3. **Échouer tôt et bruyamment.** Mieux vaut un pipeline arrêté qu'un tableau de bord qui affiche silencieusement des chiffres faux (vous l'avez vécu avec l'erreur sur les années 1985).
+3. **Échouer tôt et bruyamment.** Mieux vaut un pipeline arrêté qu'un tableau de bord qui affiche silencieusement des chiffres faux.
 4. **Fonctions pures.** `clean_gho` et les fonctions de `analysis.py` reçoivent un tableau et en renvoient un autre, sans réseau ni fichier. C'est ce qui les rend faciles à tester.
 5. **Reproductibilité.** Tout se reconstruit avec une commande : `python -m obs_sante.pipeline`.
 
@@ -80,7 +80,7 @@ observatoire-sante-afrique/
 
 ## 4. Lire le code, fichier par fichier
 
-Ordre de lecture conseillé : `config`, `ingestion`, `clean`, `schemas`, `pipeline`, `analysis`, `dashboard`, `app`, `tests`, `workflows`. Ouvrez chaque fichier à côté de ce guide.
+Ordre de lecture conseillé : `config`, `ingestion`, `clean`, `schemas`, `pipeline`, `analysis`, `dashboard`, `app`, `tests`, `workflows`.
 
 ### 4.1 `config.py` : la source de vérité
 
