@@ -95,3 +95,30 @@ try:
 
 except Exception as e:
     print("Erreur générale :", e)
+
+print("\n===== JEUX DE DONNEES DU PALUDISME =====")
+
+masque = (
+    catalogue["indicator_code"]
+    .str.contains("MALARIA", case=False, na=False)
+)
+
+resultats = catalogue[masque]
+
+print(
+    resultats[
+        ["indicator_code", "dataset_table", "example_url"]
+    ].to_string(index=False)
+)
+
+print("\n===== TABLES ADMINISTRATIVES =====")
+
+tables = (
+    catalogue["dataset_table"]
+    .dropna()
+    .unique()
+)
+
+for table in sorted(tables):
+    if "admin" in table.lower():
+        print(table)
