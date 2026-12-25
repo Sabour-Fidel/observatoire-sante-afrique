@@ -1,8 +1,7 @@
-
+```python
 import requests
 import pandas as pd
 
-# Adresse du catalogue OMS Afrique
 url = "https://data.afro.who.int/api/indicators"
 
 try:
@@ -10,20 +9,40 @@ try:
     response.raise_for_status()
 
     data = response.json()
+    df = pd.DataFrame(data)
 
-    print("Connexion réussie à l'API OMS")
-    print("Type de réponse :", type(data))
+    print("CONNEXION OMS REUSSIE")
+    print("Nombre total d'indicateurs :", len(df))
 
-    if isinstance(data, dict):
-        print("Clés disponibles :", data.keys())
+    print("\nCOLONNES DISPONIBLES :")
+    print(df.columns.tolist())
 
-    elif isinstance(data, list):
-        print("Nombre d'indicateurs :", len(data))
-        df = pd.DataFrame(data)
-        print(df.head())
+    themes = {
+        "PALUDISME": ["MALARIA", "PALUDISME"],
+        "VACCINATION": ["VACCIN", "IMMUNIZATION", "IMMUNISATION"],
+        "MORTALITE": ["MORTALITY", "MORTALITE", "MATERNAL", "NEONATAL"],
+        "NUTRITION": ["NUTRITION", "STUNTING", "WASTING"]
+    }
 
-except requests.exceptions.RequestException as e:
-    print("Erreur de connexion :", e)
+    for theme, mots_cles in themes.items():
 
-except ValueError:
-    print("La réponse reçue n'est pas au format JSON.")
+        print(f"\n========== {theme} ==========")
+
+        colonnes_texte = df.select_dtypes(include="object")
+
+        masque = colonnes_texte.apply(
+            lambda colonne: colonne.str.contains(
+                "|".join(mots_cles),
+                case=False,
+                na=False
+            )
+        ).any(axis=1)
+
+        resultat = df[masque]
+
+        print("Nombre de résultats :", len(resultat))
+        print(resultat.head(15).to_string(index=False))
+
+except Exception as e:
+    print("Erreur :", e)
+```
