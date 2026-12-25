@@ -124,12 +124,45 @@ for code in INDICATEURS:
         df = df.dropna(subset=["YEAR"])
         df["YEAR"] = df["YEAR"].astype(int)
 
-        # Pays avec au moins une valeur disponible
-        pays_couverts = (
-            df.loc[df[code].notna(), "ADMIN_0_ISO3_CODE"]
-            .unique()
-            .tolist()
-        )
+        # ==========================================
+# DISPONIBILITE REELLE PAR PAYS
+# ==========================================
+
+donnees_valides = df.dropna(subset=[code]).copy()
+
+pays_couverts = donnees_valides[
+    "ADMIN_0_ISO3_CODE"
+].unique().tolist()
+
+# Tableau détaillé par pays
+detail_pays = (
+    donnees_valides
+    .groupby("ADMIN_0_ISO3_CODE")
+    .agg(
+        premiere_annee=("YEAR", "min"),
+        derniere_annee=("YEAR", "max"),
+        annees_disponibles=("YEAR", "nunique")
+    )
+    .reset_index()
+)
+
+detail_pays["Pays"] = detail_pays[
+    "ADMIN_0_ISO3_CODE"
+].map(PAYS)
+
+detail_pays["Indicateur"] = code
+
+print("\nDisponibilité par pays :")
+print(
+    detail_pays[
+        [
+            "Pays",
+            "premiere_annee",
+            "derniere_annee",
+            "annees_disponibles"
+        ]
+    ].to_string(index=False)
+)
 
         pays_absents = sorted(set(PAYS.keys()) - set(pays_couverts))
 
