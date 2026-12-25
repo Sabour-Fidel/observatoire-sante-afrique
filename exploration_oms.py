@@ -1,4 +1,3 @@
-```python
 import requests
 import pandas as pd
 
@@ -45,4 +44,3 @@ try:
 
 except Exception as e:
     print("Erreur :", e)
-```
