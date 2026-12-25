@@ -42,8 +42,12 @@ INDICATEURS = [
     "MALARIA_SUSPECTS"
 ]
 
+# Listes pour conserver les résultats de l'audit
+resultats = []
+details_tous_pays = []
+
 # ==================================================
-# 2. RECUPERATION DU CATALOGUE
+# 2. RECUPERATION DU CATALOGUE OMS AFRO
 # ==================================================
 
 print("Connexion au catalogue OMS AFRO...")
@@ -59,8 +63,6 @@ print(f"Catalogue chargé : {len(catalogue)} indicateurs")
 # ==================================================
 # 3. AUDIT DES SEPT INDICATEURS
 # ==================================================
-
-resultats = []
 
 for code in INDICATEURS:
 
@@ -80,7 +82,6 @@ for code in INDICATEURS:
         continue
 
     dataset = correspondance.iloc[0]["dataset_table"]
-
     url = f"{BASE_URL}/data/ic/{dataset}/{code}.csv"
 
     try:
@@ -89,10 +90,9 @@ for code in INDICATEURS:
 
         df = pd.read_csv(StringIO(r.text))
 
-        print(f"Nombre total de lignes : {len(df)}")
+        print(f"Nombre total de lignes dans la source : {len(df)}")
         print("Colonnes :", list(df.columns))
 
-        # Vérifier les colonnes indispensables
         colonnes_requises = [
             "ADMIN_0_ISO3_CODE",
             "YEAR",
@@ -108,7 +108,10 @@ for code in INDICATEURS:
             })
             continue
 
-        # Conserver uniquement nos 21 pays
+        # --------------------------------------------------
+        # 3.1 Filtrer les 21 pays de Lamana
+        # --------------------------------------------------
+
         df["ADMIN_0_ISO3_CODE"] = (
             df["ADMIN_0_ISO3_CODE"].astype(str).str.strip()
         )
@@ -117,81 +120,97 @@ for code in INDICATEURS:
             df["ADMIN_0_ISO3_CODE"].isin(PAYS.keys())
         ].copy()
 
-        # Convertir les années et les valeurs
         df["YEAR"] = pd.to_numeric(df["YEAR"], errors="coerce")
         df[code] = pd.to_numeric(df[code], errors="coerce")
 
         df = df.dropna(subset=["YEAR"])
         df["YEAR"] = df["YEAR"].astype(int)
 
-        # ==========================================
-# DISPONIBILITE REELLE PAR PAYS
-# ==========================================
+        # --------------------------------------------------
+        # 3.2 Disponibilité réelle par pays
+        # --------------------------------------------------
 
-donnees_valides = df.dropna(subset=[code]).copy()
+        donnees_valides = df.dropna(subset=[code]).copy()
 
-pays_couverts = donnees_valides[
-    "ADMIN_0_ISO3_CODE"
-].unique().tolist()
+        detail_pays = (
+            donnees_valides
+            .groupby("ADMIN_0_ISO3_CODE")
+            .agg(
+                premiere_annee=("YEAR", "min"),
+                derniere_annee=("YEAR", "max"),
+                annees_disponibles=("YEAR", "nunique")
+            )
+            .reset_index()
+        )
 
-# Tableau détaillé par pays
-detail_pays = (
-    donnees_valides
-    .groupby("ADMIN_0_ISO3_CODE")
-    .agg(
-        premiere_annee=("YEAR", "min"),
-        derniere_annee=("YEAR", "max"),
-        annees_disponibles=("YEAR", "nunique")
-    )
-    .reset_index()
-)
+        # Ajouter aussi les pays sans aucune valeur
+        detail_pays = (
+            pd.DataFrame({"ADMIN_0_ISO3_CODE": list(PAYS.keys())})
+            .merge(detail_pays, on="ADMIN_0_ISO3_CODE", how="left")
+        )
 
-detail_pays["Pays"] = detail_pays[
-    "ADMIN_0_ISO3_CODE"
-].map(PAYS)
+        detail_pays["Pays"] = detail_pays[
+            "ADMIN_0_ISO3_CODE"
+        ].map(PAYS)
 
-detail_pays["Indicateur"] = code
+        detail_pays["Indicateur"] = code
 
-print("\nDisponibilité par pays :")
-print(
-    detail_pays[
-        [
-            "Pays",
-            "premiere_annee",
-            "derniere_annee",
-            "annees_disponibles"
+        detail_pays = detail_pays[
+            [
+                "Indicateur",
+                "ADMIN_0_ISO3_CODE",
+                "Pays",
+                "premiere_annee",
+                "derniere_annee",
+                "annees_disponibles"
+            ]
         ]
-    ].to_string(index=False)
-)
+
+        details_tous_pays.append(detail_pays)
+
+        print("\nDisponibilité réelle par pays :")
+        print(
+            detail_pays[
+                [
+                    "Pays",
+                    "premiere_annee",
+                    "derniere_annee",
+                    "annees_disponibles"
+                ]
+            ].to_string(index=False)
+        )
+
+        # --------------------------------------------------
+        # 3.3 Couverture et complétude globale
+        # --------------------------------------------------
+
+        pays_couverts = donnees_valides[
+            "ADMIN_0_ISO3_CODE"
+        ].unique().tolist()
 
         pays_absents = sorted(set(PAYS.keys()) - set(pays_couverts))
 
-        # Période disponible
-        if not df.empty:
-            annee_debut = int(df["YEAR"].min())
-            annee_fin = int(df["YEAR"].max())
+        if not donnees_valides.empty:
+            annee_debut = int(donnees_valides["YEAR"].min())
+            annee_fin = int(donnees_valides["YEAR"].max())
 
             nombre_annees = annee_fin - annee_debut + 1
-
-            # Nombre de couples pays-année attendus
             total_attendu = len(PAYS) * nombre_annees
 
-            # Nombre de couples pays-année avec valeur
             valeurs_valides = (
-                df.dropna(subset=[code])
-                [["ADMIN_0_ISO3_CODE", "YEAR"]]
+                donnees_valides[
+                    ["ADMIN_0_ISO3_CODE", "YEAR"]
+                ]
                 .drop_duplicates()
             )
 
             total_renseigne = len(valeurs_valides)
+            total_manquant = total_attendu - total_renseigne
 
             taux_completude = (
                 total_renseigne / total_attendu * 100
                 if total_attendu else 0
             )
-
-            total_manquant = total_attendu - total_renseigne
-
         else:
             annee_debut = None
             annee_fin = None
@@ -207,9 +226,9 @@ print(
             "Pays couverts": len(pays_couverts),
             "Pays sur 21": len(PAYS),
             "Pays absents": ", ".join(pays_absents),
-            "Première année": annee_debut,
-            "Dernière année": annee_fin,
-            "Nombre d'années": nombre_annees,
+            "Première année renseignée": annee_debut,
+            "Dernière année renseignée": annee_fin,
+            "Nombre d'années dans la période": nombre_annees,
             "Couples pays-années renseignés": total_renseigne,
             "Couples pays-années attendus": total_attendu,
             "Couples pays-années manquants": total_manquant,
@@ -219,42 +238,62 @@ print(
 
         resultats.append(resultat)
 
+        print("\nBilan de l'indicateur :")
         print(f"Pays couverts : {len(pays_couverts)}/21")
-        print(f"Période : {annee_debut} - {annee_fin}")
+        print(f"Période avec données : {annee_debut} - {annee_fin}")
         print(f"Complétude : {taux_completude:.2f}%")
 
-        print("Pays couverts :")
-        print(", ".join(
-            PAYS[p] for p in pays_couverts
-        ))
-
-    except Exception as e:
-        print(f"Erreur pour {code} : {e}")
-
+    except requests.exceptions.RequestException as e:
+        print(f"Erreur de connexion ou de téléchargement pour {code} : {e}")
         resultats.append({
             "Indicateur": code,
             "Jeu de données": dataset,
-            "Statut": f"Erreur : {e}"
+            "Statut": f"Erreur HTTP : {e}"
+        })
+
+    except Exception as e:
+        print(f"Erreur de traitement pour {code} : {e}")
+        resultats.append({
+            "Indicateur": code,
+            "Jeu de données": dataset,
+            "Statut": f"Erreur de traitement : {e}"
         })
 
 # ==================================================
-# 4. TABLEAU RECAPITULATIF
+# 4. EXPORT DU TABLEAU RECAPITULATIF
 # ==================================================
 
 audit = pd.DataFrame(resultats)
 
-print("\n")
+print("\n" + "=" * 80)
+print("TABLEAU RECAPITULATIF DE L'AUDIT")
 print("=" * 80)
-print("TABLEAU FINAL D'AUDIT DES INDICATEURS")
-print("=" * 80)
-
 print(audit.to_string(index=False))
 
-# Export CSV
 audit.to_csv(
     "audit_paludisme.csv",
     index=False,
     encoding="utf-8-sig"
 )
 
-print("\nFichier créé : audit_paludisme.csv")
+# ==================================================
+# 5. EXPORT DE LA DISPONIBILITE PAR PAYS
+# ==================================================
+
+if details_tous_pays:
+    audit_detail = pd.concat(details_tous_pays, ignore_index=True)
+
+    print("\n" + "=" * 80)
+    print("DISPONIBILITE DETAILLEE PAR PAYS")
+    print("=" * 80)
+    print(audit_detail.to_string(index=False))
+
+    audit_detail.to_csv(
+        "audit_paludisme_detail_pays.csv",
+        index=False,
+        encoding="utf-8-sig"
+    )
+
+print("\nFichiers créés :")
+print("- audit_paludisme.csv")
+print("- audit_paludisme_detail_pays.csv")
