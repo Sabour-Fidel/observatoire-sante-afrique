@@ -27,3 +27,17 @@ jobs:
       - name: Exécuter le script
         run: |
           python exploration_oms.py
+          
+      - name: Publier les fichiers CSV de l'audit
+        uses: actions/upload-artifact@v4
+        with:
+          name: resultats-audit-paludisme
+          path: |
+            audit_continuite_resume.csv
+            audit_continuite_pays.csv
+            audit_annees_manquantes.csv
+            audit_doublons_pays_annee.csv
+            audit_anomalies_valeurs.csv
+            audit_erreurs.csv
+          if-no-files-found: error
+          retention-days: 30
