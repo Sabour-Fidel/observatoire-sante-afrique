@@ -258,15 +258,6 @@ Chaque étape se termine par un exercice concret. Comptez environ une soirée pa
 7. **Ajouter une source.** Créez `ingestion/world_bank.py` (dépenses de santé, PIB par habitant), faites-la passer par le même nettoyage et la même validation, puis explorez les corrélations.
 8. **Afficher l'incertitude.** Utilisez `borne_basse` et `borne_haute` pour ajouter une bande d'incertitude sur les courbes.
 9. **Préparer la présentation.** Rédigez le récit du projet en 3 minutes : problème, données, architecture, une difficulté résolue, un constat.
-
-## 9. Questions d'entretien probables
-
-**Pourquoi séparer le pipeline de l'application ?** Pour que l'affichage soit rapide et indépendant de la disponibilité de l'API, et pour pouvoir tester chaque partie isolément.
-
-**Comment garantissez-vous la qualité des données ?** Un schéma pandera bloque le pipeline si une règle est violée (plages, unicité, pourcentages), et les fonctions de nettoyage sont couvertes par des tests.
-
-**Quelle difficulté avez-vous rencontrée ?** Les deux incidents du chapitre 6 : une erreur 400 diagnostiquée en comparant les requêtes entre elles, et une règle de validation trop stricte corrigée après vérification des données.
-
 **Quelles sont les limites des données ?** Beaucoup de valeurs sont des estimations modélisées, les séries sont révisées par l'OMS, et la dernière année disponible varie selon les pays (voir `docs/methodologie.md`).
 
 **Comment feriez-vous évoluer le projet ?** Ajouter d'autres sources (Banque mondiale), des intervalles d'incertitude, des fiches pays en PDF, et passer le stockage sur DuckDB si les volumes augmentent.
