@@ -1,0 +1,156 @@
+theme,code,nom,pays_couverts,annee_min,annee_max,n_lignes,dim1_valeurs,utilisable_en_l_etat,remarque
+Catastrophes,ORALHEALTH_AVAILABILITY_URGENTCARE,Oral health: Urgent treatment for providing emergency oral care and pain relief,20,2021.0,2021.0,20,,True,
+Catastrophes,SDGDISASTER,Average death rate due to natural disasters (per 100 000 population),16,2005.0,2021.0,153,,True,
+Catastrophes,IHRSPAR2_C07,Health emergency management,0,,,0,,False,aucune donnée pour les pays suivis
+Catastrophes,IHRSPAR2_C15,Radiation emergencies,0,,,0,,False,aucune donnée pour les pays suivis
+Catastrophes,IHRSPAR_CAPACITY08,National Health Emergency Framework,0,,,0,,False,aucune donnée pour les pays suivis
+Catastrophes,IHRSPAR_CAPACITY13,Radiation Emergencies,0,,,0,,False,aucune donnée pour les pays suivis
+Catastrophes,NONNATIONAL_HEALTHCARE_ACCESS,Does the government provide non-national (including refugees and migrants) equal access to (i) essential and/or (ii) emergency health care,0,,,0,,False,aucune donnée pour les pays suivis
+Catastrophes,SIMEX_HEP_AND_RESPONSE_CAP_ASSESS,Functional capability assessment for health emergency preparedness and response using simulation exercises (SimEx) and action reviews,0,,,0,,False,aucune donnée pour les pays suivis
+Santé mentale,GDO_q35,Estimated population-based prevalence of depression,21,2015.0,2015.0,21,,True,
+Santé mentale,HWF_0017,Environmental and Occupational Health and Hygiene Professionals  (number),21,2004.0,2024.0,91,,True,
+Santé mentale,MH_12,Age-standardized suicide rates (per 100 000 population),21,2000.0,2023.0,504,SEX_BTSX|SEX_FMLE|SEX_MLE,True,
+Santé mentale,MH_25,Stand-alone policy or plan for mental health,21,2013.0,2017.0,33,,True,
+Santé mentale,MH_3,Stand-alone mental health legislation,20,2013.0,2017.0,31,,True,
+Santé mentale,HWF_0018,Environmental and Occupational Health Inspectors and Associates  (number),19,2000.0,2024.0,60,,True,
+Santé mentale,MH_1,Mental health policy,19,2011.0,2011.0,19,,True,
+Santé mentale,MH_2,Mental health plan,19,2011.0,2011.0,19,,True,
+Santé mentale,MH_6,"Psychiatrists working in mental health sector (per 100,000)",17,2013.0,2017.0,17,,True,
+Santé mentale,MH_7,"Nurses working in mental health sector (per 100,000)",16,2013.0,2017.0,16,,True,
+Santé mentale,SE_DEV_ONTRK,"Children aged 36-59 months who are developmentally on track in at least three of the following domains: literacy-numeracy, physical development, social-emotional development and learning (%)",16,2014.0,2022.0,16,SEX_BTSX|SEX_FMLE|SEX_MLE,True,
+Santé mentale,NTD_7,"Population in areas that warrant treatment with antibiotics, facial cleanliness and environmental improvement for elimination of trachoma as a public health problem",15,2013.0,2025.0,195,,True,
+Santé mentale,RSUD_32,Sector for the treatment of alcohol-induced psychoses and other alcohol-induced psychiatric conditions,15,2008.0,2008.0,15,,True,
+Santé mentale,MH_18,"Mental health units in general hospitals (per 100,000)",14,2013.0,2017.0,14,,True,
+Santé mentale,MH_9,"Psychologists working in mental health sector (per 100,000)",14,2013.0,2017.0,14,,True,
+Santé mentale,MH_13,"Beds for mental health in general hospitals (per 100,000)",13,2013.0,2017.0,13,,True,
+Santé mentale,MH_8,"Social workers working in mental health sector (per 100,000)",13,2016.0,2017.0,13,,True,
+Santé mentale,MH_10,"Mental health outpatient facilities (per 100,000)",11,2013.0,2017.0,11,,True,
+Santé mentale,MH_24,"Mental health units in general hospitals admissions (per 100,000)",10,2014.0,2014.0,10,,True,
+Santé mentale,MH_19,"Mental hospital admissions (per 100,000)",9,2014.0,2014.0,9,,True,
+Santé mentale,MH_16,"Beds in mental hospitals (per 100,000)",8,2016.0,2017.0,8,,True,
+Santé mentale,MH_17,"Mental hospitals (per 100,000)",8,2016.0,2017.0,8,,True,
+Santé mentale,MH_11,"Mental health day treatment facilities (per 100,000)",4,2016.0,2017.0,4,,True,
+Santé mentale,MH_4,Government expenditures on mental health as a percentage of total government expenditures on health (%),3,2011.0,2011.0,3,,True,
+Santé mentale,MH_5,Government expenditures on mental hospitals as a percentage of total government expenditures on mental health (%),3,2013.0,2017.0,3,,True,
+Santé mentale,GDO_Q2x2x1_MENTAL,Identification of other plans in which dementia is integrated (Mental health),1,2017.0,2017.0,1,,True,
+Santé mentale,GDO_q11x1,Existence of dementia national nongovernmental organization,1,2017.0,2017.0,1,,True,
+Santé mentale,GDO_q11x2x1,Dementia nongovernmental organization equipped with office,1,2017.0,2017.0,1,,True,
+Santé mentale,GDO_q11x2x2_1,Dementia nongovernmental organization office branches (Sub-national),1,2017.0,2017.0,1,,True,
+Santé mentale,GDO_q11x2x2_2,Dementia nongovernmental organization office branches (Local),1,2017.0,2017.0,1,,True,
+Santé mentale,GDO_q11x2x2_3,Dementia nongovernmental organization office branches (National only),1,2017.0,2017.0,1,,True,
+Santé mentale,GDO_q11x2x3,Dementia nongovernmental organization staff primarily salaried/volunteer,1,2017.0,2017.0,1,,True,
+Santé mentale,GDO_q11x2x5,Provision of governmental funding to dementia nongovernmental organization for activities/services,1,2017.0,2017.0,1,,True,
+Santé mentale,GDO_q11x2x6,Dementia nongovernmental organization's involvement in policy development,1,2017.0,2017.0,1,,True,
+Santé mentale,GDO_q17x2x1_1,Identification of other research plans in which dementia is integrated (Mental health),1,2017.0,2017.0,1,,True,
+Santé mentale,GDO_q1x1x1,"Inclusion of dementia in a branch of government [health, ageing, social services, mental health, noncommunicable disease]",1,2017.0,2017.0,1,,True,
+Santé mentale,GDO_q8x2_2,Availability of behaviour and psychological management in community for dementia,1,2017.0,2017.0,1,,True,
+Santé mentale,GDO_q8x3_2,"Accessibility of behaviour and psychological management in community for dementia [Capital/capital and main cities/capital, main cities, rural areas]",1,2017.0,2017.0,1,,True,
+Santé mentale,GDO_q8x4_2,"Majority provider of behaviour and psychological management in community for dementia [public, private]",1,2017.0,2017.0,1,,True,
+Santé mentale,GDO_q8x5_2,Estimated number of people receiving behaviour and psychological management services in community for dementia,1,2017.0,2017.0,1,,True,
+Santé mentale,HRH_31,Environmental and public health workers density (per 1000 population),0,,,0,,False,aucune donnée pour les pays suivis
+Santé mentale,MENTAL_HEALTH_SERVICE_COVERAGE,Service coverage for people with mental health and neurological conditions,0,,,0,,False,aucune donnée pour les pays suivis
+Santé mentale,MH_21,"Total workforce in mental health sector (per 100,000)",0,,,0,,False,aucune donnée pour les pays suivis
+Santé mentale,MH_22,"Occupational therapists in mental health sector (per 100,000)",0,,,0,,False,aucune donnée pour les pays suivis
+Santé mentale,MH_23,"Other non-specialized doctors in mental health sector (per 100,000)",0,,,0,,False,aucune donnée pour les pays suivis
+Santé mentale,PRISON_B16_SUICIDERISK,In-prison standardized protocol for suicide,0,,,0,,False,aucune donnée pour les pays suivis
+Santé mentale,PRISON_B9_1_PHYCHIATRISTS_RATIO,Psychiatrists in prisons (FTEs per 1000 prisoners),0,,,0,,False,aucune donnée pour les pays suivis
+Santé mentale,PRISON_D3_DEATHS_SUICIDE_MRATE,In-prison suicide mortality rate (per 100 000 incarcerated persons per year),0,,,0,,False,aucune donnée pour les pays suivis
+Santé mentale,PRISON_D4_MH_DIAG_TOT,In-prison mental disorder diagnosis (number of diagnoses),0,,,0,,False,aucune donnée pour les pays suivis
+Santé mentale,SCSUD_FINANCINGEXP,"Substance use disorders service coverage, information on governmental expenditures",0,,,0,SCSUDSURVEYQUESTIONS_SCSUD44_01_gov_expenditure_suds_treatment_data,False,aucune ligne « total » : adapter clean_gho
+Santé mentale,SCSUD_FINANCINGSUPPORT,"Substance use disorders service coverage, information on governmental support available",0,,,0,SCSUDSURVEYQUESTIONS_SCSUD44_02_gov_expenditure_suds_treatment_addinfo|SCSUDSURVEYQUESTIONS_SCSUD44_02_gov_expenditure_suds_treatment_person|SCSUDSURVEYQUESTIONS_SCSUD44_02_gov_expenditure_suds_treatment_usd|SCSUDSURVEYQUESTIONS_SCSUD44_04_govsupport_people_sud_monetary|SCSUDSURVEYQUESTIONS_SCSUD44_04_govsupport_people_sud_nonmonetary|SCSUDSURVEYQUESTIONS_SCSUD44_05_financial_support_people_sud,False,aucune ligne « total » : adapter clean_gho
+Santé mentale,SDGSUICIDE,Crude suicide rates (per 100 000 population),0,,,0,SEX_BTSX|SEX_FMLE|SEX_MLE,False,aucune ligne « total » : adapter clean_gho
+Santé mentale,SDG_SH_STA_SCIDEN,Number of suicide deaths,0,,,0,,False,aucune donnée pour les pays suivis
+Santé mentale,WCO_INTERGOVERNMENTALORGANIZATIONS,Collaboration with Intergovernmental Organizations,0,,,0,,False,aucune donnée pour les pays suivis
+Santé mentale,WCO_INTERGOVERNMENTALORGANIZATIONS_GROUPED_PER100,Collaboration with Intergovernmental Organizations by groups (%),0,,,0,,False,aucune donnée pour les pays suivis
+Vaccination,HEPATITIS_HBV_DEATHS_NUM,Deaths caused by chronic hepatitis B (HBV) infection (number),21,2022.0,2022.0,21,,True,
+Vaccination,IMMUNIZATION_VACCINATIONCARDSSEEN,Proportion of vaccination cards seen (%),21,2011.0,2020.0,21,,True,
+Vaccination,MCV2,Measles-containing-vaccine second-dose (MCV2) immunization coverage by the locally recommended age (%) (WUENIC),21,2000.0,2025.0,546,,True,
+Vaccination,NCD_CCS_ACE,General availability of ACE inhibitors in the public health sector,21,2013.0,2021.0,105,,True,
+Vaccination,NCD_CCS_hpv,Existence of national HPV vaccination programme,21,2015.0,2019.0,63,,True,
+Vaccination,PCV3,Pneumococcal conjugate second or third-dose vaccines (PCVc) immunization coverage by the locally recommended age (%) (WUENIC),21,2008.0,2025.0,378,,True,
+Vaccination,ROTAC,Rotavirus vaccines completed dose (RotaC) immunization coverage among 1-year-olds (%),21,2006.0,2025.0,420,,True,
+Vaccination,VACCINECOVERAGE_DTP1,Diphtheria tetanus toxoid and pertussis first-dose (DTP1) immunization coverage among 1-year-olds (%) (WUENIC),21,2000.0,2025.0,546,,True,
+Vaccination,VACCINECOVERAGE_IPV1,Inactivated first-dose polio vaccine (IPV1) immunization coverage among 1-year-olds (%) (WUENIC),21,2015.0,2025.0,231,,True,
+Vaccination,VACCINEPREVENTABLE_WILDPOLIO,Number of reported cases of poliomyelitis by wild poliovirus (WPV),21,2016.0,2023.0,168,,True,
+Vaccination,W19_colours_numbers_A,Cigarette packaging and labelling must not use figurative or other signs including colors or numbers as substitutes for prohibited misleading terms and descriptors,21,2007.0,2022.0,189,,True,
+Vaccination,W19_colours_numbers_B,Other smoked tobacco packaging and labelling must not use figurative or other signs including colors or numbers as substitutes for prohibited misleading terms and descriptors,21,2007.0,2022.0,189,,True,
+Vaccination,W19_colours_numbers_C,Smokeless tobacco packaging and labelling must not use figurative or other signs including colors or numbers as substitutes for prohibited misleading terms and descriptors,21,2007.0,2022.0,189,,True,
+Vaccination,W26_plain_packaging_A,Plain packaging of cigarettes is mandatory (ie. the use of logos colours brand images or promotional information on packaging other than brand names and product names displayed in a standard colour and font style is prohibited).,21,2007.0,2022.0,189,,True,
+Vaccination,W26_plain_packaging_B,Plain packaging of other smoked tobacco products is mandatory (ie. the use of logos colours brand images or promotional information on packaging other than brand names and product names displayed in a standard colour and font style is prohibited).,21,2007.0,2022.0,189,,True,
+Vaccination,W26_plain_packaging_C,Plain packaging of smokeless tobacco products is mandatory (ie. the use of logos colours brand images or promotional information on packaging other than brand names and product names displayed in a standard colour and font style is prohibited).,21,2007.0,2022.0,189,,True,
+Vaccination,WHS3_46,Total tetanus - number of reported cases,21,1974.0,2025.0,1085,,True,
+Vaccination,WHS3_49,Poliomyelitis - number of reported cases,21,1980.0,2018.0,787,,True,
+Vaccination,WHS3_50,Yellow fever - number of reported cases,21,1974.0,2025.0,1087,,True,
+Vaccination,WHS3_56,Neonatal tetanus - number of reported cases,21,1974.0,2025.0,1086,,True,
+Vaccination,WHS3_62,Measles - number of reported cases,21,1974.0,2025.0,1086,,True,
+Vaccination,WHS4_100,Diphtheria tetanus toxoid and pertussis third-dose  (DTP3) immunization coverage among 1-year-olds (%) (WUENIC),21,2000.0,2025.0,546,,True,
+Vaccination,WHS4_117,Hepatitis B (HepB3) immunization coverage among 1-year-olds (%) (WUENIC),21,2000.0,2025.0,546,,True,
+Vaccination,WHS4_128,Neonates protected at birth against neonatal tetanus (PAB) (%),21,2000.0,2022.0,483,,True,
+Vaccination,WHS4_129,Hib (Hib3) immunization coverage among 1-year-olds (%) (WUENIC),21,2000.0,2025.0,546,,True,
+Vaccination,WHS4_543,BCG immunization coverage among 1-year-olds (%) (WUENIC),21,2000.0,2025.0,546,,True,
+Vaccination,WHS4_544,Polio vaccine: inactivated second or third-dose polio vaccine (IPVc) immunization coverage by the locally recommended age (%) (WUENIC),21,2021.0,2025.0,105,,True,
+Vaccination,WHS8_110,Measles-containing-vaccine first-dose (MCV1) immunization coverage among 1-year-olds (%) (WUENIC),21,2000.0,2025.0,546,,True,
+Vaccination,VACCINECOVERAGE_YFV,Yellow fever vaccine (YFV) immunization coverage among 1-year olds (%),18,2000.0,2025.0,442,,True,
+Vaccination,VACCINECOVERAGE_MENA_C,Meningococcal A conjugate (MENGA) vaccine immunization coverage (%) (WUENIC),15,2016.0,2025.0,150,,True,
+Vaccination,SDGHPVRECEIVED,HPV immunization coverage estimates among primary target cohort (9-14 years old girls) (%),12,2010.0,2025.0,192,,True,
+Vaccination,HEPATITIS_DEATHS_NUM,Hepatitis - Deaths caused by chronic hepatitis B and C,0,,,0,DATANATURE_COUNTRYREPORTED|DATANATURE_MODELLED,False,aucune ligne « total » : adapter clean_gho
+Vaccination,HEPATITIS_DEATHS_RATE,Hepatitis - Deaths caused by chronic hepatitis B and C (per 100 000 population),0,,,0,DATANATURE_COUNTRYREPORTED|DATANATURE_MODELLED,False,aucune ligne « total » : adapter clean_gho
+Vaccination,HEPATITIS_HBV_DIAGNOSED_NUM,Chronic hepatitis B (HBV) infected persons diagnosed (number),0,,,0,DATANATURE_COUNTRYREPORTED|DATANATURE_MODELLED,False,aucune ligne « total » : adapter clean_gho
+Vaccination,HEPATITIS_HBV_DIAGNOSIS_PERINFECTED_PER100,Chronic hepatitis B (HBV) diagnosis coverage as a percentage of infected (%),0,,,0,DATANATURE_COUNTRYREPORTED|DATANATURE_MODELLED,False,aucune ligne « total » : adapter clean_gho
+Vaccination,HEPATITIS_HBV_INFECTIONS_NEW_NUM,New chronic hepatitis B (HBV) infections (number),0,,,0,DATANATURE_COUNTRYREPORTED|DATANATURE_MODELLED,False,aucune ligne « total » : adapter clean_gho
+Vaccination,HEPATITIS_HBV_LIVINGWITH_NUM,People living with chronic hepatitis B (HBV) (number),0,,,0,DATANATURE_COUNTRYREPORTED|DATANATURE_MODELLED,False,aucune ligne « total » : adapter clean_gho
+Vaccination,HEPATITIS_HBV_PREVALENCE_PER100,Prevalence of chronic hepatitis B (HBV) in the general population (%),0,,,0,DATANATURE_COUNTRYREPORTED|DATANATURE_MODELLED,False,aucune ligne « total » : adapter clean_gho
+Vaccination,HEPATITIS_HBV_TREATMENT_NUM,Persons on chronic hepatitis B (HBV) treatment (number),0,,,0,DATANATURE_COUNTRYREPORTED|DATANATURE_MODELLED,False,aucune ligne « total » : adapter clean_gho
+Vaccination,HEPATITIS_HBV_TREATMENT_PERDIAGNOSED_PER100,Chronic hepatitis B (HBV) treatment rate as percentage of diagnosed (%),0,,,0,DATANATURE_COUNTRYREPORTED|DATANATURE_MODELLED,False,aucune ligne « total » : adapter clean_gho
+Vaccination,HEPATITIS_HBV_TREATMENT_PERINFECTED_PER100,Chronic hepatitis B (HBV) treatment rate as percentage of total infected (%),0,,,0,DATANATURE_COUNTRYREPORTED|DATANATURE_MODELLED,False,aucune ligne « total » : adapter clean_gho
+Vaccination,HEPB_HBSAG_CARRIER,Hepatitis B surface antigen (HBsAG) carriers (per 100 000 population),0,,,0,AGEGROUP_YEARSALL|AGEGROUP_YEARSUNDER5,False,aucune ligne « total » : adapter clean_gho
+Vaccination,IMP_REG_SYSTEMS_TARGETED_HEALTH_PRODUCTS,"Improved regulatory systems for targeted health products (medicines, vaccines, medical devices including diagnostics)",0,,,0,,False,aucune donnée pour les pays suivis
+Vaccination,PRISON_B11_VACPREV_DTP,In-prison vaccination for DTP,0,,,0,,False,aucune donnée pour les pays suivis
+Vaccination,PRISON_B11_VACPREV_FLU,In-prison vaccination for seasonal flu,0,,,0,,False,aucune donnée pour les pays suivis
+Vaccination,PRISON_B11_VACPREV_HEPA,In-prison vaccination for Hepatitis A,0,,,0,,False,aucune donnée pour les pays suivis
+Vaccination,PRISON_B11_VACPREV_HEPB,In-prison vaccination for Hepatitis B,0,,,0,,False,aucune donnée pour les pays suivis
+Vaccination,PRISON_B11_VACPREV_HPV,In-prison vaccination for HPV,0,,,0,,False,aucune donnée pour les pays suivis
+Vaccination,PRISON_B11_VACPREV_MMR,In-prison vaccination for MMR,0,,,0,,False,aucune donnée pour les pays suivis
+Vaccination,PRISON_D4_HEPB_DIAG_TOT,In-prison Hepatitis B diagnosis (number of diagnoses),0,,,0,,False,aucune donnée pour les pays suivis
+Vaccination,SDGHEPHBSAGPRV,Hepatitis B surface antigen (HBsAg) prevalence (%),0,,,0,AGEGROUP_YEARSUNDER5,False,aucune ligne « total » : adapter clean_gho
+Vaccination,W26_plainSPACEpackaging_A,Plain packaging of cigarettes is mandatory (ie. the use of logos colours brand images or promotional information on packaging other than brand names and product names displayed in a standard colour and font style is prohibited).,0,,,0,,False,aucune donnée pour les pays suivis
+Vaccination,WHS2_168,Distribution of causes of death among children aged <5 years (%) - Measles,0,,,0,,False,aucune donnée pour les pays suivis
+Vaccination,bcgv,BCG immunization coverage among one-year-olds (%),0,,,0,,False,aucune donnée pour les pays suivis
+Vaccination,dptv,DTP3 immunization coverage among one-year-olds (%),0,,,0,,False,aucune donnée pour les pays suivis
+Vaccination,fullv,Full immunization coverage among one-year-olds (%),0,,,0,,False,aucune donnée pour les pays suivis
+Vaccination,mslv,Measles immunization coverage among one-year-olds (%),0,,,0,,False,aucune donnée pour les pays suivis
+Vaccination,poliov,Polio immunization coverage among one-year-olds (%),0,,,0,,False,aucune donnée pour les pays suivis
+Violence,SA_0000001434,"Age-standardized DALYs, self-inflicted injury, per 100,000",21,2004.0,2004.0,21,SEX_BTSX|SEX_FMLE|SEX_MLE,True,
+Violence,SA_0000001435,"Age-standardized DALYs, other unintentional injuries, per 100,000",21,2004.0,2004.0,21,SEX_BTSX|SEX_FMLE|SEX_MLE,True,
+Violence,SA_0000001436,"Age-standardized DALYs, violence, per 100,000",21,2004.0,2004.0,21,SEX_BTSX|SEX_FMLE|SEX_MLE,True,
+Violence,SA_0000001453,"Age-standardized death rates, self-inflicted injury, per 100,000",21,2002.0,2004.0,42,SEX_BTSX|SEX_FMLE|SEX_MLE,True,
+Violence,SA_0000001454,"Age-standardized death rates, other unintentional injuries, per 100,000",21,2004.0,2004.0,21,SEX_BTSX|SEX_FMLE|SEX_MLE,True,
+Violence,SA_0000001455,"Age-standardized death rates, violence, per 100,000",21,2002.0,2004.0,42,SEX_BTSX|SEX_FMLE|SEX_MLE,True,
+Violence,VIOLENCE_HOMICIDENUM,Estimates of number of homicides,21,2000.0,2019.0,420,SEX_BTSX|SEX_FMLE|SEX_MLE,True,
+Violence,VIOLENCE_HOMICIDERATE,Estimates of rates of homicides per 100 000 population,21,2000.0,2021.0,462,SEX_BTSX|SEX_FMLE|SEX_MLE,True,
+Violence,CHILDVIOL,Indicator 16.2.1: Proportion of children aged 1-17 years who experienced any physical punishment and/or psychological aggression by caregivers in the past month,18,2006.0,2022.0,18,SEX_BTSX|SEX_FMLE|SEX_MLE,True,
+Violence,VIOLENCE_EXTENTIMP_ALLTYPES,Extent of implementation of  mental health services for victims of all types of violence,11,2014.0,2014.0,11,,True,
+Violence,VIOLENCE_EXTENTIMP_CHILDHOMEVISIT,Child maltreatment: Extent of implementation of home-visiting programmes,11,2014.0,2014.0,11,,True,
+Violence,VIOLENCE_EXTENTIMP_ELDERCAREGIVER,Elder abuse: Extent of implementation  of caregiver-support programmes,11,2014.0,2014.0,11,,True,
+Violence,VIOLENCE_EXTENTIMP_PARTNERVIOLPREVENTION,Intimate partner violence: Extent of implementation  of dating violence prevention programmes,11,2014.0,2014.0,11,,True,
+Violence,VIOLENCE_EXTENTIMP_VICTIMSMEDICOLEGAL,Extent of implementation of medico-legal services for victims of sexual violence,11,2014.0,2014.0,11,,True,
+Violence,VIOLENCE_EXTENTIMP_YOUTHLIFESKILLS,Youth violence: Extent of implementation of life-skills and social development programmes,11,2014.0,2014.0,11,,True,
+Violence,OCC_19,Occupational injuries attributable deaths,0,,,0,,False,aucune donnée pour les pays suivis
+Violence,OCC_20,Occupational injuries attributable DALYs ('000),0,,,0,,False,aucune donnée pour les pays suivis
+Violence,OCC_21,Occupational injuries attributable deaths per 100'000 capita,0,,,0,,False,aucune donnée pour les pays suivis
+Violence,OCC_22,Occupational injuries attributable DALYs per 100'000 capita,0,,,0,,False,aucune donnée pour les pays suivis
+Violence,RHR_IPV,Intimate partner violence prevalence among ever partnered women (%),0,,,0,,False,aucune donnée pour les pays suivis
+Violence,RHR_NPSV,Proportion of women and girls aged 15 years and older who have been subjected to sexual violence by someone other than a partner in their lifetime since age 15 (%),0,,,0,SEX_FMLE,False,aucune ligne « total » : adapter clean_gho
+Violence,RHR_NPSV12M,Proportion of women and girls aged 15 years or older who have been subjected to sexual violence by someone other than a partner in the past 12 months (%) – related to SDG 5.2.2,0,,,0,SEX_FMLE,False,aucune ligne « total » : adapter clean_gho
+Violence,SA_0000001460,"Age-standardized death rates (15+ years), violence, per 100,000",0,,,0,,False,aucune donnée pour les pays suivis
+Violence,SA_0000001465,"Hospital discharges, alcohol-related injuries and poisoning, per 100,000",0,,,0,,False,aucune donnée pour les pays suivis
+Violence,SA_0000001472,"Alcohol-related injury mortality, per 1,000",0,,,0,,False,aucune donnée pour les pays suivis
+Violence,SDGIPV12M,Proportion of ever-partnered women and girls aged 15 years or older subjected to physical and/or sexual violence by a current or former intimate partner in the previous 12 months,0,,,0,SEX_FMLE,False,aucune ligne « total » : adapter clean_gho
+Violence,SDGIPVLT,Proportion of ever-partnered women and girls aged 15–49 years subjected to physical and/or sexual violence by a current or former intimate partner in their lifetime,0,,,0,SEX_FMLE,False,aucune ligne « total » : adapter clean_gho
+Violence,VIOLENCE_CHILD_EMOTIONAL,Lifetime prevalence of child emotional abuse (%),0,,,0,,False,aucune donnée pour les pays suivis
+Violence,VIOLENCE_CHILD_PHYSICAL,Lifetime prevalence of child physical abuse (%),0,,,0,,False,aucune donnée pour les pays suivis
+Violence,VIOLENCE_CHILD_SEXUAL,Lifetime prevalence of child sexual abuse (%),0,,,0,,False,aucune donnée pour les pays suivis
+Violence,WCO_SEAHPRTRAINING,"Sexual exploitation, abuse and harassment prevention and response training",0,,,0,,False,aucune donnée pour les pays suivis
+Violence,WCO_SEAHPRTRAINING_GROUPED_PER100,"Sexual exploitation, abuse and harassment prevention and response training by groups (%)",0,,,0,,False,aucune donnée pour les pays suivis
+Violence,WHS2_166,Distribution of causes of death among children aged <5 years (%) - Injuries,0,,,0,,False,aucune donnée pour les pays suivis
+Violence,WHS2_174,Distribution of years of life lost by broader causes (%) - Injuries,0,,,0,,False,aucune donnée pour les pays suivis
