@@ -19,7 +19,7 @@ PAGES = [
      "Homicides, violence envers les enfants, catastrophes naturelles"),
     ("pages/6_Sante_mentale.py", "Santé mentale", "🧠", {"Santé mentale"},
      "Suicide, dépression et ressources en santé mentale"),
-    ("pages/4_Comparaison.py", "Comparaison", "⚖️", None,
+    ("pages/7_Comparaison.py", "Comparaison", "⚖️", None,
      "Comparer des pays sur tous les indicateurs"),
 ]
 
