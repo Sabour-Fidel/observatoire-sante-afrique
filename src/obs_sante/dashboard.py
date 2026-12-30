@@ -40,7 +40,11 @@ def render_indicator(df: pd.DataFrame, code: str) -> None:
         return
 
     annees = sorted(d["annee"].unique().tolist())
-    annee = st.select_slider("Année", annees, value=annees[-1], key=f"an_{code}")
+    if len(annees) > 1:
+        annee = st.select_slider("Année", annees, value=annees[-1], key=f"an_{code}")
+    else:
+        annee = annees[0]
+        st.info(f"Une seule année disponible pour cet indicateur : {annee}.")
     da = d[d["annee"] == annee]
     echelle = "Greens" if meta["higher_is_better"] else "Reds"
 
@@ -69,10 +73,25 @@ def render_indicator(df: pd.DataFrame, code: str) -> None:
     st.caption(SOURCE_NOTE)
 
 
-def render_theme(theme: str) -> None:
+def render_theme(*themes: str) -> None:
+    """Affiche les indicateurs d'un ou plusieurs thèmes.
+
+    Jusqu'à 2 indicateurs : tous à la suite. Au-delà : une liste déroulante, pour que
+    la page reste légère (une seule carte calculée à la fois).
+    """
     df = require_data()
-    codes = [c for c, m in INDICATORS.items() if m["theme"] == theme]
-    for i, code in enumerate(codes):
-        if i:
-            st.divider()
-        render_indicator(df, code)
+    codes = [c for c, m in INDICATORS.items() if m["theme"] in themes]
+    if len(codes) <= 2:
+        for i, code in enumerate(codes):
+            if i:
+                st.divider()
+            render_indicator(df, code)
+        return
+
+    def etiquette(code: str) -> str:
+        meta = INDICATORS[code]
+        prefixe = f"{meta['theme']} · " if len(themes) > 1 else ""
+        return prefixe + meta["label"]
+
+    code = st.selectbox("Indicateur", codes, format_func=etiquette, key=f"sel_{'_'.join(themes)}")
+    render_indicator(df, code)
