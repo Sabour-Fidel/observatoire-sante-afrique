@@ -26,7 +26,19 @@ PAGES = [
 df = require_data()
 meta = load_metadata()
 
-st.title("🩺 Observatoire de santé publique")
+st.title("lamana")
+# Identité visuelle et présentation
+st.markdown(
+    """
+    <div style="padding: 10px 0 15px 0;">
+        <h2 style="color: #52677F; font-weight: 400; margin-top: 5px;">
+            🩺 Observatoire des données de santé publique
+        </h2>
+    </div>
+    """,
+    unsafe_allow_html=True
+)
+
 st.markdown(
     f"Suivi de **{len(INDICATORS)} indicateurs** de santé publique dans les "
     f"**{len(COUNTRIES)} pays d'Afrique subsaharienne francophone**, à partir des données "
