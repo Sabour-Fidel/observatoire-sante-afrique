@@ -4,7 +4,7 @@ from obs_sante import analysis
 from obs_sante.config import COUNTRIES, INDICATORS, SOURCE_NOTE
 from obs_sante.dashboard import load_metadata, require_data
 
-st.set_page_config(page_title="Observatoire santé Afrique", page_icon="🩺", layout="wide")
+st.set_page_config(page_title="lamana", page_icon="🩺", layout="wide")
 
 # (fichier, titre, icône, thèmes affichés sur la page, description)
 PAGES = [
