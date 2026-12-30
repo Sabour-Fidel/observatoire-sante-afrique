@@ -9,14 +9,15 @@ d'Afrique subsaharienne francophone, à partir des données ouvertes de l'Organi
 Santé : paludisme, vaccination et maladies évitables, mortalité, violence, catastrophes naturelles
 et santé mentale.
 
-**🔗 Démo en ligne :** _à ajouter après déploiement_
+**🔗 Démo en ligne :** https://observatoire-sante-afrique-aajjb3pynopkzkbyzqc4nb.streamlit.app/
 
-![Capture d'écran](docs/capture.png) <!-- à ajouter -->
+<img width="752" height="807" alt="image" src="https://github.com/user-attachments/assets/26f9741b-f6c9-407a-b7d0-7ed9a8a5c040" />
+
 
 ## Pourquoi ce projet
 
-Les données de santé publique sur l'Afrique francophone existent, mais sont dispersées, en anglais
-et rarement présentées de façon comparative. Ce projet propose une vue unifiée, en français, mise à
+Les données de santé publique sur l'Afrique francophone existent, mais sont dispersées
+et rarement présentées de façon comparative. Ce projet propose une vue unifiée, mise à
 jour automatiquement chaque mois. Les indicateurs sont choisis de façon documentée (exploration du
 catalogue de l'OMS et profil de couverture par pays) et les limites des données sont affichées
 explicitement.
@@ -103,8 +104,7 @@ Pour ajouter un indicateur, voir la section « Ajouter un indicateur » du
 
 ## Constats clés
 
-_À rédiger après exploration des données : 3 à 5 observations chiffrées, par exemple l'évolution
-de la mortalité des moins de 5 ans depuis 2000, les pays où la couverture vaccinale a reculé, etc._
+_À rédiger après exploration des données._
 
 ## Limites
 
@@ -122,12 +122,10 @@ Voir [docs/methodologie.md](docs/methodologie.md).
 
 - [x] Exploration du catalogue de l'OMS et sélection documentée des indicateurs
 - [x] Thèmes violence, catastrophes naturelles et santé mentale
-- [ ] Violence conjugale et violence sexuelle (données réservées aux femmes : adapter le nettoyage)
-- [ ] Ajouter la Banque mondiale (dépenses de santé, PIB par habitant) pour des analyses de corrélation
 - [ ] Afficher les intervalles d'incertitude (bornes basse et haute)
-- [ ] Ajouter l'accès à l'eau potable et l'assainissement
-- [ ] Export PDF d'une fiche pays
-- [ ] Version anglaise de l'interface
+- [ ] Banc d'essai de modèles de projection (référence naïve, tendance, lissage exponentiel, modèle groupé, gradient boosting) avec validation temporelle
+- [ ] Page « Projections » avec intervalles d'incertitude et trajectoire vers les cibles 2030 de couverture vaccinale
+- [ ] Modèle explicatif multi-indicateurs, après intégration de la Banque mondiale
 
 ## Licence
 
